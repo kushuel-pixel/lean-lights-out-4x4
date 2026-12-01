@@ -1,0 +1,116 @@
+LightsOutLower.lean:90:53: warning: This simp argument is unused:
+  Bool.false_xor
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [lin, BitVec.getLsbD_xor, get_pick, (show (units 0).getLsbD 0 = true from rfl),
+    (show (units 1).getLsbD 0 = false from rfl), (show (units 2).getLsbD 0 = false from rfl),
+    (show (units 3).getLsbD 0 = false from rfl), (show (units 4).getLsbD 0 = false from rfl),
+    (show (units 5).getLsbD 0 = false from rfl), (show (units 6).getLsbD 0 = false from rfl),
+    (show (units 7).getLsbD 0 = false from rfl), (show (units 8).getLsbD 0 = false from rfl),
+    (show (units 9).getLsbD 0 = false from rfl), (show (units 10).getLsbD 0 = false from rfl),
+    (show (units 11).getLsbD 0 = false from rfl), (show (units 12).getLsbD 0 = false from rfl),
+    (show (units 13).getLsbD 0 = false from rfl), (show (units 14).getLsbD 0 = false from rfl),
+    (show (units 15).getLsbD 0 = false from rfl), Bool.and_false, Bool.and_true, Bool.xor_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LightsOutLower.lean:386:38: warning: Variable name `hq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'LightsOutStructure.full_kernel_exact' depends on axioms: [propext, Quot.sound]
+LightsOutLower.lean:419:45: warning: This simp argument is unused:
+  BitVec.xor_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hz, pick_zero, BitVec.zero_xor]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LightsOutLower.lean:440:24: warning: This simp argument is unused:
+  BitVec.zero_xor
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pick_zero, BitVec.xor_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LightsOutLower.lean:443:23: warning: This simp argument is unused:
+  h12
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h14, h15, hh]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LightsOutLower.lean:443:28: warning: This simp argument is unused:
+  h14
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h12, h15, hh]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LightsOutLower.lean:443:33: warning: This simp argument is unused:
+  h15
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h12, h14, hh]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LightsOutStructure.corner_kernel_exact' depends on axioms: [propext, Quot.sound]
+LightsOutLower.lean:462:28: warning: This simp argument is unused:
+  BitVec.zero_xor
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hz, pick_zero, BitVec.xor_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LightsOutLower.lean:486:23: warning: This simp argument is unused:
+  h13
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h14, h15, hh]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LightsOutLower.lean:486:28: warning: This simp argument is unused:
+  h14
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h13, h15, hh]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LightsOutLower.lean:486:33: warning: This simp argument is unused:
+  h15
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h13, h14, hh]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LightsOutStructure.edge_kernel_exact' depends on axioms: [propext, Quot.sound]
+LightsOutLower.lean:505:28: warning: This simp argument is unused:
+  BitVec.zero_xor
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hz, pick_zero, BitVec.xor_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LightsOutLower.lean:529:23: warning: This simp argument is unused:
+  h12
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h13, h14, hh]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LightsOutLower.lean:529:28: warning: This simp argument is unused:
+  h13
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h12, h14, hh]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LightsOutLower.lean:529:33: warning: This simp argument is unused:
+  h14
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h12, h13, hh]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LightsOutStructure.inside_kernel_exact' depends on axioms: [propext, Quot.sound]
